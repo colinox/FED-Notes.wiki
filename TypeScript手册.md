@@ -1,1 +1,0 @@
-TypeScript手册
